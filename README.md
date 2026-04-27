@@ -71,7 +71,7 @@ This project **requires** Redis to manage the job queue. Without it, the worker 
 ### Command
 
 ```
-git clone https://github.com/rkt0209/Code-Judge.git
+git clone https://github.com/Pranav14/Code_Judge.git
 ```
 ### Go inside the project:
 ```
